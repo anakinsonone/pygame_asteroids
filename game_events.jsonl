@@ -1,0 +1,15 @@
+{"timestamp": "21:31:15.192", "elapsed_s": 3, "frame": 197, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:16.305", "elapsed_s": 4, "frame": 266, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:17.144", "elapsed_s": 5, "frame": 318, "type": "asteroid_shot"}
+{"timestamp": "21:31:17.145", "elapsed_s": 5, "frame": 318, "type": "asteroid_split"}
+{"timestamp": "21:31:18.694", "elapsed_s": 6, "frame": 414, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:19.001", "elapsed_s": 7, "frame": 433, "type": "asteroid_shot"}
+{"timestamp": "21:31:19.001", "elapsed_s": 7, "frame": 433, "type": "asteroid_split"}
+{"timestamp": "21:31:19.787", "elapsed_s": 8, "frame": 482, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:19.883", "elapsed_s": 8, "frame": 488, "type": "asteroid_shot"}
+{"timestamp": "21:31:20.817", "elapsed_s": 9, "frame": 546, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:20.962", "elapsed_s": 9, "frame": 555, "type": "asteroid_shot"}
+{"timestamp": "21:31:21.732", "elapsed_s": 9, "frame": 603, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:21.893", "elapsed_s": 10, "frame": 613, "type": "asteroid_shot"}
+{"timestamp": "21:31:25.199", "elapsed_s": 13, "frame": 818, "type": "shoot", "pos": [640.0, 360.0]}
+{"timestamp": "21:31:25.248", "elapsed_s": 13, "frame": 821, "type": "player_hit"}
